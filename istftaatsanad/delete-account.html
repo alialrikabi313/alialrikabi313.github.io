@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>حذف الحساب – استفتاءات الشيخ السند | Account Deletion</title>
+<meta name="description" content="طلب حذف الحساب والبيانات لتطبيق استفتاءات الشيخ السند — Request account and data deletion for the Istftaat Al-Sanad app." />
+<style>
+  body {
+    font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+    max-width: 760px;
+    margin: 32px auto;
+    padding: 0 20px;
+    line-height: 1.8;
+    color: #1f1f1f;
+    background: #fbf8f2;
+  }
+  h1 { color: #3E2C18; border-bottom: 2px solid #C9A878; padding-bottom: 8px; }
+  h2 { color: #5C4528; margin-top: 28px; }
+  .meta { color: #6B6B6B; font-size: 0.95em; margin-bottom: 24px; }
+  ul, ol { padding-right: 24px; }
+  li { margin-bottom: 6px; }
+  a { color: #9C7E4F; }
+  .box {
+    background: #fff;
+    border: 1px solid #E0D6C2;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-family: monospace;
+    direction: ltr;
+    text-align: left;
+  }
+  .cta {
+    background: #5C4528;
+    color: #fff !important;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 12px 0;
+    font-weight: 600;
+  }
+  .note {
+    background: #fff8e1;
+    border-right: 4px solid #C9A878;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 16px 0;
+  }
+  .lang-switch { text-align: left; font-size: 0.9em; }
+  section.en { direction: ltr; text-align: left; margin-top: 48px; padding-top: 24px; border-top: 2px solid #C9A878; }
+  section.en ul, section.en ol { padding-right: 0; padding-left: 24px; }
+  section.en .note { border-right: none; border-left: 4px solid #C9A878; }
+  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #E0D6C2; font-size: 0.9em; color: #6B6B6B; }
+</style>
+</head>
+<body>
+
+<div class="lang-switch"><a href="#en">English</a></div>
+
+<section lang="ar">
+<h1>حذف الحساب والبيانات</h1>
+
+<div class="meta">
+  <strong>اسم التطبيق:</strong> استفتاءات الشيخ السند<br>
+  <strong>المطوّر:</strong> علي الركابي<br>
+  <strong>تاريخ آخر تحديث:</strong> 10 ديسمبر 2026
+</div>
+
+<div class="box">Package: com.alialrikabi313.istftaatsanad2</div>
+
+<p>
+يحقّ لكل مستخدم في تطبيق <strong>استفتاءات الشيخ السند</strong> طلب حذف حسابه
+وكل البيانات المرتبطة به في أي وقت، مجاناً وبدون مبرّرات.
+</p>
+
+<h2>كيف تطلب الحذف</h2>
+<ol>
+  <li>اضغط الزر أدناه، أو أرسل بريداً إلكترونياً إلى العنوان المكتوب تحته.</li>
+  <li>اكتب في الرسالة البريد الإلكتروني الذي سجّلت به في التطبيق، واسم التطبيق.</li>
+  <li>نتحقّق من الطلب، ثم نحذف الحساب والبيانات، ونرسل لك رسالة تأكيد.</li>
+</ol>
+
+<a href="mailto:alialrikabi313a@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%20-%20%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%A7%D9%84%D8%B3%D9%86%D8%AF%20(Account%20deletion%20request)" class="cta">
+  📧 إرسال طلب الحذف
+</a>
+
+<p>أو راسلنا يدوياً على:
+<a href="mailto:alialrikabi313a@gmail.com">alialrikabi313a@gmail.com</a>
+</p>
+
+<h2>البيانات التي سيتم حذفها</h2>
+<ul>
+  <li>حسابك (البريد الإلكتروني واسم العرض) من Firebase Authentication وسجلّ المستخدم في قاعدة البيانات</li>
+  <li>كل أسئلتك المرسَلة عبر صندوق الوارد (الاسم، البريد، نصّ السؤال، والجواب)</li>
+  <li>أي مفضّلة محفوظة على خوادمنا ضمن حسابك</li>
+  <li>رمز الإشعارات (FCM token) المرتبط بحسابك</li>
+  <li>أي معرّفات شخصية أخرى مرتبطة بك في خوادمنا</li>
+</ul>
+
+<h2>البيانات التي قد تُحفَظ</h2>
+<ul>
+  <li>تقارير الأعطال المُجهَّلة (Firebase Crashlytics) التي لا تتضمّن أيّ معرّف شخصي</li>
+  <li>إحصاءات استخدام مُجمَّعة (Firebase Analytics) غير مرتبطة بهويّتك</li>
+</ul>
+
+<h2>المدّة الزمنية للحذف</h2>
+<p>
+سيتم تنفيذ طلب الحذف خلال <strong>30 يوماً كحدّ أقصى</strong> من استلام البريد،
+وعادةً خلال أيام قليلة. ستصلك رسالة تأكيد بعد إتمام الحذف.
+</p>
+
+<div class="note">
+<strong>ملاحظة:</strong> يمكنك استخدام التطبيق دون إنشاء حساب (وضع الضيف).
+في هذه الحالة لا توجد بيانات حساب لحذفها أصلاً، والمفضّلة والإعدادات محفوظة محلياً
+على جهازك ويمكنك حذفها بإلغاء تثبيت التطبيق أو بمسح بياناته من إعدادات الهاتف.
+</div>
+
+<h2>للاستفسار</h2>
+<p>
+لأي سؤال يخصّ الحذف أو الخصوصية، راسلنا على:
+<br>
+<a href="mailto:alialrikabi313a@gmail.com">alialrikabi313a@gmail.com</a>
+</p>
+</section>
+
+<section class="en" id="en" lang="en" dir="ltr">
+<h1>Delete Your Account and Data</h1>
+
+<div class="meta">
+  <strong>App:</strong> استفتاءات الشيخ السند (Istftaat Al-Sheikh Al-Sanad)<br>
+  <strong>Developer:</strong> Ali Alrikabi<br>
+  <strong>Last updated:</strong> December 10, 2026
+</div>
+
+<p>
+Every user of <strong>استفتاءات الشيخ السند</strong> can request deletion of their
+account and all associated data at any time, free of charge and without giving a reason.
+</p>
+
+<h2>How to request deletion</h2>
+<ol>
+  <li>Send an email to <a href="mailto:alialrikabi313a@gmail.com?subject=Account%20deletion%20request%20-%20Istftaat%20Al-Sanad">alialrikabi313a@gmail.com</a> with the subject "Account deletion request".</li>
+  <li>Include the email address you signed in with in the app, and the app name.</li>
+  <li>We verify the request, delete the account and its data, and email you a confirmation.</li>
+</ol>
+
+<h2>Data that will be deleted</h2>
+<ul>
+  <li>Your account (email address and display name) in Firebase Authentication and your user record in our database</li>
+  <li>All questions you sent through the in-app inbox (name, email, question text and answer)</li>
+  <li>Any favorites stored on our servers under your account</li>
+  <li>The notification token (FCM token) linked to your account</li>
+  <li>Any other personal identifiers linked to you on our servers</li>
+</ul>
+
+<h2>Data that may be kept</h2>
+<ul>
+  <li>Anonymized crash reports (Firebase Crashlytics) that contain no personal identifiers</li>
+  <li>Aggregated usage statistics (Firebase Analytics) that are not linked to your identity</li>
+</ul>
+
+<h2>Timeframe</h2>
+<p>
+Deletion is completed within <strong>30 days at most</strong> of receiving your email,
+and usually within a few days. You will receive a confirmation email when it is done.
+</p>
+
+<div class="note">
+<strong>Note:</strong> You can use the app without an account (guest mode). In that case there is
+no account data to delete; favorites and settings are stored only on your device and are removed
+when you uninstall the app or clear its data.
+</div>
+</section>
+
+<footer>
+اطّلع أيضاً على <a href="./privacy-policy.html">سياسة الخصوصية الكاملة</a> ·
+See also the <a href="./privacy-policy.html">full privacy policy</a>.
+</footer>
+
+</body>
+</html>
